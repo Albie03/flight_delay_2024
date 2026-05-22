@@ -1,0 +1,16 @@
+# Virtual environment folder
+.venv/
+venv/
+ENV/
+
+# Python caching files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local environment variables / secrets
+.env
+
+# Jupyter Notebook checkpoints (if you use notebooks)
+.ipynb_checkpoints/

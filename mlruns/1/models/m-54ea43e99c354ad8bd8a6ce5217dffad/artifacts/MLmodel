@@ -1,0 +1,23 @@
+artifact_path: file:///C:/flight_delay_2024/mlruns/1/models/m-54ea43e99c354ad8bd8a6ce5217dffad/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.9
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.12.0
+model_id: m-54ea43e99c354ad8bd8a6ce5217dffad
+model_size_bytes: 1652255
+model_uuid: m-54ea43e99c354ad8bd8a6ce5217dffad
+prompts: null
+run_id: 90f7f85f0c24451197bf02abd0c50171
+utc_time_created: '2026-05-22 03:49:22.134325'

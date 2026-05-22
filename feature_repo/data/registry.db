@@ -1,0 +1,83 @@
+
+R
+2
+airline"op_unique_carrierJflight_delay_mlops
+¬¬¿Ğ ÛçÑ¬¬¿Ğ ÛçÑ
+D
+$
+route"routeJflight_delay_mlops
+¬¬¿Ğ ÛçÑ¬¬¿Ğ ÛçÑ
+N
+.
+origin_airport"originJflight_delay_mlops
+¬¬¿Ğ ÛçÑ¬¬¿Ğ ÛçÑ
+I
+)
+__dummy"
+__dummy_idJflight_delay_mlops
+¬¬¿Ğ ÛçÑ¬¬¿Ğ ÛçÑ1"$68f66cb5-82d0-4787-ae61-221c55620e9b*•­¿Ğğœ÷ş2®
+û
+airline_featuresflight_delay_mlopsairline"
+airline_avg_arr_delay"
+airline_delay_rate"
+airline_critical_rate2€ç„:Òevent_timestampZ53../data/processed/flight_features_for_feast.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢3../data/processed/flight_features_for_feast.parquet’¬¬¿ĞĞĞ y"¬¬¿Ğ ÛçÑ@b
+op_unique_carrier’latest.
+¬¬¿Ğ ÛçÑ”­¿Ğàæ›
+€È¬€¹¾Ğ2­
+û
+origin_airport_featuresflight_delay_mlopsorigin_airport"
+origin_avg_arr_delay"
+origin_delay_rate"
+origin_critical_rate2€ç„:Òevent_timestampZ53../data/processed/flight_features_for_feast.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢3../data/processed/flight_features_for_feast.parquet’¬¬¿ĞĞĞ y"¬¬¿Ğ ÛçÑ@b
+
+origin’latest-
+¬¬¿ĞøšâÒ•­¿Ğè‚–
+€È¬€¹¾Ğ2˜
+å
+route_featuresflight_delay_mlopsroute"
+route_avg_arr_delay"
+route_delay_rate"
+route_critical_rate2€ç„:Òevent_timestampZ53../data/processed/flight_features_for_feast.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢3../data/processed/flight_features_for_feast.parquet’¬¬¿ĞĞĞ y"¬¬¿Ğ ÛçÑ@b	
+route’latest.
+¬¬¿ĞøšâÒ•­¿Ğğœ÷ş
+€È¬€¹¾ĞRµ
+
+,feast.infra.online_stores.sqlite.SqliteTable"]
+6C:\flight_delay_2024\feature_repo\data\online_store.db#flight_delay_mlops_airline_features
+”
+,feast.infra.online_stores.sqlite.SqliteTable"d
+6C:\flight_delay_2024\feature_repo\data\online_store.db*flight_delay_mlops_origin_airport_features
+‹
+,feast.infra.online_stores.sqlite.SqliteTable"[
+6C:\flight_delay_2024\feature_repo\data\online_store.db!flight_delay_mlops_route_featuresbçevent_timestampZ53../data/processed/flight_features_for_feast.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢3../data/processed/flight_features_for_feast.parquetªflight_delay_mlops’¬¬¿ĞĞĞ y"¬¬¿Ğ ÛçÑŠ2
+
+flight_delay_mlops
+¬¬¿ĞĞ×ë{¬¬¿ĞĞ×ë{’
+‡
+airline_featuresflight_delay_mlops"feature_view*œ
+û
+airline_featuresflight_delay_mlopsairline"
+airline_avg_arr_delay"
+airline_delay_rate"
+airline_critical_rate2€ç„:Òevent_timestampZ53../data/processed/flight_features_for_feast.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢3../data/processed/flight_features_for_feast.parquet’¬¬¿ĞĞĞ y"¬¬¿Ğ ÛçÑ@b
+op_unique_carrier’latest
+¬¬¿Ğ ÛçÑ¬¬¿Ğ ÛçÑ2¬¬¿ĞøšâÒB$589200b9-9d1e-4244-8f34-75c80bedeed0
+
+origin_airport_featuresflight_delay_mlops"feature_view*œ
+û
+origin_airport_featuresflight_delay_mlopsorigin_airport"
+origin_avg_arr_delay"
+origin_delay_rate"
+origin_critical_rate2€ç„:Òevent_timestampZ53../data/processed/flight_features_for_feast.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢3../data/processed/flight_features_for_feast.parquet’¬¬¿ĞĞĞ y"¬¬¿Ğ ÛçÑ@b
+
+origin’latest
+¬¬¿ĞøšâÒ¬¬¿ĞøšâÒ2¬¬¿ĞøšâÒB$112ea8e0-d1ad-418f-b49c-1974d21e25b0
+ï
+route_featuresflight_delay_mlops"feature_view*†
+å
+route_featuresflight_delay_mlopsroute"
+route_avg_arr_delay"
+route_delay_rate"
+route_critical_rate2€ç„:Òevent_timestampZ53../data/processed/flight_features_for_feast.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢3../data/processed/flight_features_for_feast.parquet’¬¬¿ĞĞĞ y"¬¬¿Ğ ÛçÑ@b	
+route’latest
+¬¬¿ĞøšâÒ¬¬¿ĞøšâÒ2¬¬¿ĞøšâÒB$3308084e-c96e-4a5f-beed-1ffc49be5ad7
